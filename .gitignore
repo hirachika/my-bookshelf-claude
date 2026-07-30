@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# Claude Code のローカル設定(個人環境固有)
+.claude/settings.local.json
+
+# 個人の読書データ(エクセルから変換した取り込み用ファイル)
+public/books-import.json

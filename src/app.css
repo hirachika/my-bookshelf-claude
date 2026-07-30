@@ -1,0 +1,162 @@
+:root {
+  /* Header */
+  --color-header-bg: #fe4c55;
+  --color-header-heading: #ffffff;
+  --color-header-btn-bg: #ffffff;
+  --color-header-btn-text: #000000;
+
+  /* Main */
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-text: #000000;
+  --color-text-muted: #a5a5a5;
+  --color-highlight-bg: #fe4c55;
+  --color-highlight-text: #ffffff;
+  --color-icon-bg: #dddddd;
+  --color-icon-text: #000000;
+  --color-border: #dddddd;
+  --color-track: #dddddd;
+
+  /* Buttons */
+  --color-primary: #fe4c55;
+  --color-primary-text: #ffffff;
+  --color-primary-hover: #e43b44;
+  --color-surface-alt: #fef4e2;
+  --color-surface-alt-hover: #f7e8cf;
+  --color-secondary-text: #000000;
+
+  --color-danger: #fe4c55;
+  --color-star: #fe4c55;
+
+  --radius: 10px;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Hiragino Sans', 'Yu Gothic UI', 'Segoe UI', system-ui, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 0.45rem 0.6rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}
+
+h1, h2, h3 {
+  margin: 0 0 0.5rem;
+  color: var(--color-text);
+}
+
+.app-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem 3rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid transparent;
+  background: var(--color-surface-alt);
+  color: var(--color-secondary-text);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.btn:hover {
+  background: var(--color-surface-alt-hover);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-primary-text);
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+.btn-danger {
+  color: var(--color-danger);
+  border-color: var(--color-danger);
+  background: transparent;
+}
+
+.btn-danger:hover {
+  background: var(--color-surface-alt);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.badge {
+  display: inline-block;
+  width: fit-content;
+  /* flexコンテナの子になったとき引き伸ばされないようにする */
+  align-self: flex-start;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: var(--color-surface-alt);
+  color: var(--color-secondary-text);
+  border: 1px solid transparent;
+}
+
+.badge-status-未読 {
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  border-color: var(--color-border);
+}
+
+.badge-status-読書中 {
+  background: var(--color-surface);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.badge-status-読了 {
+  background: var(--color-highlight-bg);
+  color: var(--color-highlight-text);
+  border-color: var(--color-highlight-bg);
+}
+
+.badge-status-挫折 {
+  background: var(--color-text-muted);
+  color: var(--color-surface);
+  border-color: var(--color-text-muted);
+}
